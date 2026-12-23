@@ -7,6 +7,7 @@ Upstream and third-party components retain their own copyrights, licences and re
 The executable embeds a complete offline notice reader under **About & licenses**. It contains One ROM's licence, the One ROM website-derived and WASM notices, supplied custom USB plugin notices, pico-sdkless, picobootx, TinyUSB, Electron, and the runtime's complete Chromium component collection.
 
 - One ROM software/firmware v0.8.2: MIT, copyright 2026 Piers Finlayson. [Licence](https://github.com/piersfinlayson/one-rom/blob/v0.8.2/LICENSE.md), [upstream source](https://github.com/piersfinlayson/one-rom/tree/v0.8.2).
+- **AirFrog firmware and tooling: created by Piers Finlayson.** Copyright (c) 2026 Piers Finlayson; MIT licence. The Version Four wireless programming path uses his AirFrog ecosystem. [Original AirFrog project](https://github.com/piersfinlayson/airfrog-v2), [retained AirFrog licence](AIRFROG-LICENSE.txt). AirLink is the separate interface-board name; Rapid Fire additions do not replace his authorship or imply his endorsement.
 - Supplied custom plugin ownership marker: Copyright 2026 TXRX. That marker is retained rather than replaced by the application credit; the source headers examined identify MIT licensing.
 - TinyUSB: MIT; copyright 2018 hathach, with descriptor code notices including Ha Thach retained.
 - pico-sdkless and picobootx: MIT; Piers Finlayson notices retained.
