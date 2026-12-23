@@ -28,6 +28,8 @@ The wireless **Display Trace (DT) - UART disabled** choice supports Fire 28A/B/C
 
 ## AirFrog firmware, AirLink board
 
+**AirFrog firmware and tooling were created by Piers Finlayson.** His original copyright and MIT licence are retained in [AIRFROG-LICENSE.txt](AIRFROG-LICENSE.txt). The AirLink board and Rapid Fire app additions do not replace that credit or imply upstream endorsement.
+
 The connection choice is **Wi-Fi — AirFrog / AirLink**. AirFrog is the firmware; AirLink is the board. Connect the PC to a network that reaches the device, discover it or enter its configured address and password, then connect. The app uses the existing OneROM CLI for inspection, programming and verification. It does not install AirFrog firmware onto AirLink.
 
 ![Version Four wireless connection](images/programmer-wifi.png)
@@ -50,6 +52,6 @@ Rapid Fire reports successful USB device-identity readback and TunerPro upload, 
 - [Credits and notices](NOTICES.md)
 - [Matching third-party source and library replacement](THIRD-PARTY-SOURCE.md)
 
-This public repository contains downloads and documentation, not private application source, unlock keys, development history or user ROMs. GitHub-generated Source code archives contain the public repository only. Version Three remains available independently; installing Version Four does not replace that repository.
+This public repository contains downloads and documentation, not private application source, unlock keys, development history or user ROMs. GitHub-generated Source code archives contain the public repository only. Version Four is the newer upgrade, moving to OneROM firmware 0.8.2 from Version Three's 0.8.0. Users can move to Version Four; the separate Version Three download remains available for those who prefer the earlier release.
 
 OneROM originates with Piers Finlayson. Upstream and supplied plugin notices remain in the offline **About & licenses** reader. This is an independent modified utility, not official OneROM Studio; no upstream endorsement is implied.
