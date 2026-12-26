@@ -6,7 +6,9 @@ Created by **Rapid Fire**. A separate Windows x64 application release using **On
 
 **Copyright © 2026 Rapid Fire** for the original application additions. [Free for personal, private, non-commercial use only](LICENSE.txt). Business use requires separate written permission from Rapid Fire. The MIT licences for OneROM and [AirFrog](third-party/AIRFROG-LICENSE.txt) cover those components. They do not extend to the entire application. See [third-party notices](NOTICES.md) and [FFmpeg sources and replacement instructions](THIRD-PARTY-SOURCE.md).
 
-Download the single `Performance-OneROM-v4-Rapid-Fire-4.0.2.exe` release asset. Firmware and system plugins are bundled; supply your own authorized BIN. The app works offline and extracts its bundled runtime locally while running. The PDF and PNG references are optional downloads.
+[**Windows ZIP with licence**](https://github.com/RapidFire-001/onerom-v4/releases/download/v4.0.2/Performance-OneROM-v4-Rapid-Fire-4.0.2-with-licence.zip) · Extract the ZIP and keep the included `LICENSE.txt` with the app. The separate executable is unchanged.
+
+Open **Performance-OneROM-v4-Rapid-Fire-4.0.2.exe** on 64-bit Windows. Firmware and system plugins are bundled; supply your own authorized BIN. The app works offline and extracts its bundled runtime locally while running. The PDF and PNG references are optional downloads.
 
 ![Version Four USB programmer](images/programmer-usb.png)
 
